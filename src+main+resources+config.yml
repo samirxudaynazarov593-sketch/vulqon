@@ -1,0 +1,56 @@
+# VolcanoWarpEvent configuration (Minecraft 1.16.5)
+# Set the crater using /vulqonset in-game.
+crater:
+  world: world
+  x: 0.5
+  y: 80.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+  set: false
+
+schedule:
+  enabled: true
+  interval-minutes: 120
+
+eruption:
+  duration-seconds: 45
+  launch-interval-ticks: 5
+  horizontal-speed-min: 0.35
+  horizontal-speed-max: 1.15
+  vertical-speed-min: 0.65
+  vertical-speed-max: 1.65
+  damage: 6.0
+  fire-ticks: 80
+  trail-flame-count: 2
+  trail-smoke-count: 1
+  impact-particle-count: 18
+  item-fireproof-seconds: 10
+
+messages:
+  start: "&6&l[VULQON!] &eVulqon otilmoqda! meteorlarni toping!"
+  end: "&6&l[VULQON!]  &aVulqon hodisasi yakunlandi."
+  no-crater: "&cAvval /vulqonset orqali vulqon markazini belgilang."
+  already-running: "&cVulqon hodisasi allaqachon davom etmoqda."
+  started: "&eVulqon hodisasi boshlandi."
+  reloaded: "&aKonfiguratsiya qayta yuklandi."
+  set: "&aVulqon markazi saqlandi: &f%world% %x%, %y%, %z%"
+
+loot:
+  - material: GOLD_INGOT
+    min-amount: 1
+    max-amount: 3
+    weight: 35
+  - material: IRON_INGOT
+    min-amount: 2
+    max-amount: 6
+    weight: 30
+  - material: DIAMOND
+    min-amount: 1
+    max-amount: 2
+    weight: 10
+  - material: COAL
+    min-amount: 3
+    max-amount: 8
+    weight: 25
+

@@ -1,0 +1,25 @@
+name: VolcanoWarpEvent
+version: 1.0.0
+main: uz.volcanowarp.VolcanoWarpEvent
+api-version: 1.16
+author: OpenAI
+description: Configurable, non-block-destructive volcano eruption event.
+
+commands:
+  vulqonset:
+    description: Saves your current location as the volcano crater.
+    usage: /vulqonset
+    permission: volcano.admin
+  vulqonstart:
+    description: Starts a volcano eruption.
+    usage: /vulqonstart
+    permission: volcano.admin
+  vulqonreload:
+    description: Reloads the volcano configuration.
+    usage: /vulqonreload
+    permission: volcano.admin
+
+permissions:
+  volcano.admin:
+    description: Allows administration of the volcano event.
+    default: op
